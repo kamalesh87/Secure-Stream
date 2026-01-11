@@ -1,0 +1,5 @@
+{
+  "name": "Secure-Stream",
+  "description": "A production-grade project scaffold with Spring Boot architecture reference and a functional React frontend using TypeScript and Tailwind CSS.",
+  "requestFramePermissions": []
+}
